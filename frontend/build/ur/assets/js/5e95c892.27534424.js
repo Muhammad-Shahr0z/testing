@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunktemp_docusaurus_app=globalThis.webpackChunktemp_docusaurus_app||[]).push([[9647],{7121:(s,e,u)=>{u.r(e),u.d(e,{default:()=>o});u(6540);var a=u(4164),r=u(7559),p=u(5500),c=u(2831),t=u(1732),l=u(4848);function o(s){return(0,l.jsx)(p.e3,{className:(0,a.A)(r.G.wrapper.docsPages),children:(0,l.jsx)(t.A,{children:(0,c.v)(s.route.routes)})})}}}]);

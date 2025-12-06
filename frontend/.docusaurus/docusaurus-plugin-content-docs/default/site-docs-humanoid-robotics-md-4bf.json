@@ -1,0 +1,28 @@
+{
+  "id": "humanoid-robotics",
+  "title": "Basics of Humanoid Robotics",
+  "description": "This chapter delves into the fundamentals of humanoid robotics, exploring their design, control, and potential.",
+  "source": "@site/docs/humanoid-robotics.md",
+  "sourceDirName": ".",
+  "slug": "/humanoid-robotics",
+  "permalink": "/Hackathon-2025-Robotics-ai-Book1/ur/docs/humanoid-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Muhammad-Shahr0z/Hackathon-2025-Robotics-ai-Book1/tree/main/frontend/docs/humanoid-robotics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "humanoid-robotics",
+    "title": "Basics of Humanoid Robotics",
+    "slug": "/humanoid-robotics"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Translate your site",
+    "permalink": "/Hackathon-2025-Robotics-ai-Book1/ur/docs/tutorial-extras/translate-your-site"
+  },
+  "next": {
+    "title": "جسمانی AI کا تعارف",
+    "permalink": "/Hackathon-2025-Robotics-ai-Book1/ur/docs/intro"
+  }
+}

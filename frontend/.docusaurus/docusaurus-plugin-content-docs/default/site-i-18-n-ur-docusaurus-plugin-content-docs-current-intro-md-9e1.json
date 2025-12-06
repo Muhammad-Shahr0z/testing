@@ -1,0 +1,24 @@
+{
+  "id": "intro",
+  "title": "جسمانی AI کا تعارف",
+  "description": "یہ باب جسمانی AI کے بنیادی تصورات، اس کی اہمیت، اور حقیقی دنیا میں اس کے اطلاقات کو متعارف کراتا ہے۔",
+  "source": "@site/i18n/ur/docusaurus-plugin-content-docs/current/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/Hackathon-2025-Robotics-ai-Book1/ur/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Muhammad-Shahr0z/Hackathon-2025-Robotics-ai-Book1/tree/main/frontend/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "intro",
+    "title": "جسمانی AI کا تعارف",
+    "slug": "/intro"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Basics of Humanoid Robotics",
+    "permalink": "/Hackathon-2025-Robotics-ai-Book1/ur/docs/humanoid-robotics"
+  }
+}

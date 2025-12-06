@@ -1,0 +1,827 @@
+{
+  "entrypoints": [
+    "main"
+  ],
+  "origins": {
+    "416": [
+      1869,
+      416
+    ],
+    "2237": [
+      2237
+    ],
+    "2693": [
+      2693
+    ],
+    "2760": [
+      2760
+    ],
+    "3269": [
+      867,
+      1869,
+      3249,
+      4212,
+      4813,
+      7639,
+      7643,
+      3269
+    ],
+    "7639": [
+      867,
+      1869,
+      3249,
+      3269,
+      4813,
+      6061,
+      7643,
+      8401,
+      7639
+    ],
+    "8913": [
+      1869,
+      8913
+    ],
+    "17896441": [
+      1869,
+      7639,
+      8401
+    ],
+    "59362658": [
+      9325
+    ],
+    "main": [
+      1869,
+      5354,
+      8792
+    ],
+    "runtime~main": [
+      1869,
+      8792,
+      5354
+    ],
+    "01a85c17": [
+      1869,
+      8209
+    ],
+    "14eb3368": [
+      1869,
+      6969
+    ],
+    "14f2bbf5": [
+      9035
+    ],
+    "18c41134": [
+      9262
+    ],
+    "1a4e3797": [
+      1869,
+      2138
+    ],
+    "1df93b7f": [
+      1869,
+      4583
+    ],
+    "1e4232ab": [
+      1953
+    ],
+    "1f391b9e": [
+      1869,
+      7639,
+      6061
+    ],
+    "33fc5bb8": [
+      1869,
+      3269,
+      7639,
+      867
+    ],
+    "36994c47": [
+      9858
+    ],
+    "36abeaea": [
+      449
+    ],
+    "393be207": [
+      4134
+    ],
+    "46b0cc21": [
+      2018
+    ],
+    "4bffc7b0": [
+      6293
+    ],
+    "517ca13f": [
+      6770
+    ],
+    "52c817ab": [
+      5058
+    ],
+    "533a09ca": [
+      3098
+    ],
+    "5c868d36": [
+      1974
+    ],
+    "5e95c892": [
+      9647
+    ],
+    "621db11d": [
+      1869,
+      3269,
+      4212
+    ],
+    "6875c492": [
+      1869,
+      3269,
+      7639,
+      4813
+    ],
+    "6d69c366": [
+      3800
+    ],
+    "73664a40": [
+      1972
+    ],
+    "7661071f": [
+      8737
+    ],
+    "814f3328": [
+      7472
+    ],
+    "822bd8ab": [
+      2748
+    ],
+    "84214d27": [
+      9809
+    ],
+    "8717b14a": [
+      3694
+    ],
+    "925b3f96": [
+      8609
+    ],
+    "93bbf83b": [
+      8290
+    ],
+    "9e1a014e": [
+      375
+    ],
+    "9e4087bc": [
+      2711
+    ],
+    "9f4233a2": [
+      2459
+    ],
+    "a6aa9e1f": [
+      1869,
+      3269,
+      7639,
+      7643
+    ],
+    "a7456010": [
+      1235
+    ],
+    "a7bd4aaa": [
+      7098
+    ],
+    "a94703ab": [
+      1869,
+      9048
+    ],
+    "aba21aa0": [
+      5742
+    ],
+    "acecf23e": [
+      1903
+    ],
+    "bd5b5261": [
+      82
+    ],
+    "c141421f": [
+      957
+    ],
+    "c769729b": [
+      3628
+    ],
+    "ccc49370": [
+      1869,
+      3269,
+      7639,
+      3249
+    ],
+    "d9f32620": [
+      5557
+    ],
+    "dff1c289": [
+      1724
+    ],
+    "e273c56f": [
+      9328
+    ],
+    "e44a2883": [
+      4736
+    ],
+    "f4062ceb": [
+      2771
+    ],
+    "f4f34a3a": [
+      3637
+    ],
+    "f55d3e7a": [
+      8863
+    ],
+    "fe488eba": [
+      8150
+    ],
+    "styles": [
+      416,
+      867,
+      2138,
+      3249,
+      3269,
+      4212,
+      4583,
+      4813,
+      5354,
+      6061,
+      6969,
+      7639,
+      7643,
+      8209,
+      8401,
+      8792,
+      8913,
+      9048,
+      1869
+    ]
+  },
+  "assets": {
+    "82": {
+      "js": [
+        {
+          "file": "assets/js/bd5b5261.390c2362.js",
+          "hash": "2782f9c5d8e69e08",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/bd5b5261.390c2362.js"
+        }
+      ]
+    },
+    "375": {
+      "js": [
+        {
+          "file": "assets/js/9e1a014e.5ab823bd.js",
+          "hash": "8e1b84d364b95dad",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/9e1a014e.5ab823bd.js"
+        }
+      ]
+    },
+    "416": {
+      "js": [
+        {
+          "file": "assets/js/416.38e82bef.js",
+          "hash": "a1a8a2df32dc6e70",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/416.38e82bef.js"
+        }
+      ]
+    },
+    "449": {
+      "js": [
+        {
+          "file": "assets/js/36abeaea.050defc2.js",
+          "hash": "2974e2b339493a59",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/36abeaea.050defc2.js"
+        }
+      ]
+    },
+    "867": {
+      "js": [
+        {
+          "file": "assets/js/33fc5bb8.020c21bd.js",
+          "hash": "1ce1772b5bb92dc1",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/33fc5bb8.020c21bd.js"
+        }
+      ]
+    },
+    "957": {
+      "js": [
+        {
+          "file": "assets/js/c141421f.555546f9.js",
+          "hash": "e4b0c9b23dfa773f",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/c141421f.555546f9.js"
+        }
+      ]
+    },
+    "1235": {
+      "js": [
+        {
+          "file": "assets/js/a7456010.93089448.js",
+          "hash": "89b04bc2dcfeeade",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/a7456010.93089448.js"
+        }
+      ]
+    },
+    "1724": {
+      "js": [
+        {
+          "file": "assets/js/dff1c289.505ef4e0.js",
+          "hash": "1660beb9d75968e9",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/dff1c289.505ef4e0.js"
+        }
+      ]
+    },
+    "1869": {
+      "css": [
+        {
+          "file": "assets/css/styles.c31f0db8.css",
+          "hash": "b1dfacf14012af22",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/css/styles.c31f0db8.css"
+        }
+      ]
+    },
+    "1903": {
+      "js": [
+        {
+          "file": "assets/js/acecf23e.61c1a6ea.js",
+          "hash": "98580a5752e9f275",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/acecf23e.61c1a6ea.js"
+        }
+      ]
+    },
+    "1953": {
+      "js": [
+        {
+          "file": "assets/js/1e4232ab.5b2cd8dc.js",
+          "hash": "d098ef08ba877db9",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/1e4232ab.5b2cd8dc.js"
+        }
+      ]
+    },
+    "1972": {
+      "js": [
+        {
+          "file": "assets/js/73664a40.3da99c53.js",
+          "hash": "508202818b59400b",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/73664a40.3da99c53.js"
+        }
+      ]
+    },
+    "1974": {
+      "js": [
+        {
+          "file": "assets/js/5c868d36.92433c9d.js",
+          "hash": "37704de0030ff02e",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/5c868d36.92433c9d.js"
+        }
+      ]
+    },
+    "2018": {
+      "js": [
+        {
+          "file": "assets/js/46b0cc21.b2e3fbdd.js",
+          "hash": "1b5a98aed32d94cd",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/46b0cc21.b2e3fbdd.js"
+        }
+      ]
+    },
+    "2138": {
+      "js": [
+        {
+          "file": "assets/js/1a4e3797.78fa306b.js",
+          "hash": "88dcaf370c200a7e",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/1a4e3797.78fa306b.js"
+        }
+      ]
+    },
+    "2237": {
+      "js": [
+        {
+          "file": "assets/js/2237.993eeced.js",
+          "hash": "cf75c2d615776962",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/2237.993eeced.js"
+        }
+      ]
+    },
+    "2459": {
+      "js": [
+        {
+          "file": "assets/js/9f4233a2.445dbf78.js",
+          "hash": "70c5833ffd79208b",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/9f4233a2.445dbf78.js"
+        }
+      ]
+    },
+    "2693": {
+      "js": [
+        {
+          "file": "assets/js/2693.4d3dd765.js",
+          "hash": "92a4d0d67ecb5724",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/2693.4d3dd765.js"
+        }
+      ]
+    },
+    "2711": {
+      "js": [
+        {
+          "file": "assets/js/9e4087bc.15f9b6ce.js",
+          "hash": "261390680ead96c7",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/9e4087bc.15f9b6ce.js"
+        }
+      ]
+    },
+    "2748": {
+      "js": [
+        {
+          "file": "assets/js/822bd8ab.63e45f13.js",
+          "hash": "6299dc45ce0cea51",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/822bd8ab.63e45f13.js"
+        }
+      ]
+    },
+    "2760": {
+      "js": [
+        {
+          "file": "assets/js/2760.83b51db4.js",
+          "hash": "46bd77f7160ce112",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/2760.83b51db4.js"
+        }
+      ]
+    },
+    "2771": {
+      "js": [
+        {
+          "file": "assets/js/f4062ceb.ba6221a7.js",
+          "hash": "c2e1616c0ede5400",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/f4062ceb.ba6221a7.js"
+        }
+      ]
+    },
+    "3098": {
+      "js": [
+        {
+          "file": "assets/js/533a09ca.df3ea7ae.js",
+          "hash": "119b3980d2354d06",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/533a09ca.df3ea7ae.js"
+        }
+      ]
+    },
+    "3249": {
+      "js": [
+        {
+          "file": "assets/js/ccc49370.5768bbe7.js",
+          "hash": "9c4c0f81bb384705",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/ccc49370.5768bbe7.js"
+        }
+      ]
+    },
+    "3269": {
+      "js": [
+        {
+          "file": "assets/js/3269.2ebdb08b.js",
+          "hash": "182c7f1440186b77",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/3269.2ebdb08b.js"
+        }
+      ]
+    },
+    "3628": {
+      "js": [
+        {
+          "file": "assets/js/c769729b.2a29b8ec.js",
+          "hash": "f402c16486b71ffa",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/c769729b.2a29b8ec.js"
+        }
+      ]
+    },
+    "3637": {
+      "js": [
+        {
+          "file": "assets/js/f4f34a3a.af3db022.js",
+          "hash": "fff239ae2bbe3080",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/f4f34a3a.af3db022.js"
+        }
+      ]
+    },
+    "3694": {
+      "js": [
+        {
+          "file": "assets/js/8717b14a.227089ea.js",
+          "hash": "5d4cab95e75a251f",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/8717b14a.227089ea.js"
+        }
+      ]
+    },
+    "3800": {
+      "js": [
+        {
+          "file": "assets/js/6d69c366.9099ef9f.js",
+          "hash": "46e52224537ae41a",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/6d69c366.9099ef9f.js"
+        }
+      ]
+    },
+    "4134": {
+      "js": [
+        {
+          "file": "assets/js/393be207.8d30788b.js",
+          "hash": "71e830c81ae6588f",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/393be207.8d30788b.js"
+        }
+      ]
+    },
+    "4212": {
+      "js": [
+        {
+          "file": "assets/js/621db11d.d62edd39.js",
+          "hash": "33392be9c42041fd",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/621db11d.d62edd39.js"
+        }
+      ]
+    },
+    "4583": {
+      "js": [
+        {
+          "file": "assets/js/1df93b7f.cb625438.js",
+          "hash": "6860bb693956d5f1",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/1df93b7f.cb625438.js"
+        }
+      ]
+    },
+    "4736": {
+      "js": [
+        {
+          "file": "assets/js/e44a2883.49251e83.js",
+          "hash": "04e2c051390a232a",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/e44a2883.49251e83.js"
+        }
+      ]
+    },
+    "4813": {
+      "js": [
+        {
+          "file": "assets/js/6875c492.385101bd.js",
+          "hash": "91659ee5ad6ffa57",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/6875c492.385101bd.js"
+        }
+      ]
+    },
+    "5058": {
+      "js": [
+        {
+          "file": "assets/js/52c817ab.523705fd.js",
+          "hash": "98580344963636a3",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/52c817ab.523705fd.js"
+        }
+      ]
+    },
+    "5354": {
+      "js": [
+        {
+          "file": "assets/js/runtime~main.04587123.js",
+          "hash": "7a0c5f2d4b524d21",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/runtime~main.04587123.js"
+        }
+      ]
+    },
+    "5557": {
+      "js": [
+        {
+          "file": "assets/js/d9f32620.5c442e50.js",
+          "hash": "955feb6070968aed",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/d9f32620.5c442e50.js"
+        }
+      ]
+    },
+    "5742": {
+      "js": [
+        {
+          "file": "assets/js/aba21aa0.84e948fc.js",
+          "hash": "7c903d9a566a68d6",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/aba21aa0.84e948fc.js"
+        }
+      ]
+    },
+    "6061": {
+      "js": [
+        {
+          "file": "assets/js/1f391b9e.a8e50f9b.js",
+          "hash": "fe261e6daaef88be",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/1f391b9e.a8e50f9b.js"
+        }
+      ]
+    },
+    "6293": {
+      "js": [
+        {
+          "file": "assets/js/4bffc7b0.9a5bfd85.js",
+          "hash": "cbb9a63d59ea6d05",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/4bffc7b0.9a5bfd85.js"
+        }
+      ]
+    },
+    "6770": {
+      "js": [
+        {
+          "file": "assets/js/517ca13f.85f7fe8e.js",
+          "hash": "295761f5ba3bb860",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/517ca13f.85f7fe8e.js"
+        }
+      ]
+    },
+    "6969": {
+      "js": [
+        {
+          "file": "assets/js/14eb3368.646b3103.js",
+          "hash": "92bcf6a27f5aeeda",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/14eb3368.646b3103.js"
+        }
+      ]
+    },
+    "7098": {
+      "js": [
+        {
+          "file": "assets/js/a7bd4aaa.a5300939.js",
+          "hash": "ad80d5aee7512530",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/a7bd4aaa.a5300939.js"
+        }
+      ]
+    },
+    "7472": {
+      "js": [
+        {
+          "file": "assets/js/814f3328.893e3a44.js",
+          "hash": "cb5be1a1779c1c37",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/814f3328.893e3a44.js"
+        }
+      ]
+    },
+    "7639": {
+      "js": [
+        {
+          "file": "assets/js/7639.074a4ea4.js",
+          "hash": "16f560c0f00ac6a6",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/7639.074a4ea4.js"
+        }
+      ]
+    },
+    "7643": {
+      "js": [
+        {
+          "file": "assets/js/a6aa9e1f.4551d66f.js",
+          "hash": "bb955618c6dd4e6b",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/a6aa9e1f.4551d66f.js"
+        }
+      ]
+    },
+    "8150": {
+      "js": [
+        {
+          "file": "assets/js/fe488eba.8be2689c.js",
+          "hash": "691c03e67de93916",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/fe488eba.8be2689c.js"
+        }
+      ]
+    },
+    "8209": {
+      "js": [
+        {
+          "file": "assets/js/01a85c17.13b46be9.js",
+          "hash": "252acb427c11c67e",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/01a85c17.13b46be9.js"
+        }
+      ]
+    },
+    "8290": {
+      "js": [
+        {
+          "file": "assets/js/93bbf83b.53bf05dc.js",
+          "hash": "69e8e08dc8eee89d",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/93bbf83b.53bf05dc.js"
+        }
+      ]
+    },
+    "8401": {
+      "js": [
+        {
+          "file": "assets/js/17896441.5825aa27.js",
+          "hash": "842865ace2d24fec",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/17896441.5825aa27.js"
+        }
+      ]
+    },
+    "8609": {
+      "js": [
+        {
+          "file": "assets/js/925b3f96.5a32031d.js",
+          "hash": "38261a52433b28af",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/925b3f96.5a32031d.js"
+        }
+      ]
+    },
+    "8737": {
+      "js": [
+        {
+          "file": "assets/js/7661071f.fd3c7779.js",
+          "hash": "b2746baab98ae628",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/7661071f.fd3c7779.js"
+        }
+      ]
+    },
+    "8792": {
+      "js": [
+        {
+          "file": "assets/js/main.603bd421.js",
+          "hash": "9778e31a9c040e0f",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/main.603bd421.js"
+        }
+      ]
+    },
+    "8863": {
+      "js": [
+        {
+          "file": "assets/js/f55d3e7a.4cb35f0b.js",
+          "hash": "309b8fdc4fa074da",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/f55d3e7a.4cb35f0b.js"
+        }
+      ]
+    },
+    "8913": {
+      "js": [
+        {
+          "file": "assets/js/8913.aef7b100.js",
+          "hash": "835e92af725bdfa5",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/8913.aef7b100.js"
+        }
+      ]
+    },
+    "9035": {
+      "js": [
+        {
+          "file": "assets/js/14f2bbf5.a3103ff7.js",
+          "hash": "57af5ff73f914267",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/14f2bbf5.a3103ff7.js"
+        }
+      ]
+    },
+    "9048": {
+      "js": [
+        {
+          "file": "assets/js/a94703ab.7ccf8504.js",
+          "hash": "b3982d51f710c78d",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/a94703ab.7ccf8504.js"
+        }
+      ]
+    },
+    "9262": {
+      "js": [
+        {
+          "file": "assets/js/18c41134.0fbc4b0a.js",
+          "hash": "5514e88c631f5a68",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/18c41134.0fbc4b0a.js"
+        }
+      ]
+    },
+    "9325": {
+      "js": [
+        {
+          "file": "assets/js/59362658.6c32237e.js",
+          "hash": "40bd85cecb00a82a",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/59362658.6c32237e.js"
+        }
+      ]
+    },
+    "9328": {
+      "js": [
+        {
+          "file": "assets/js/e273c56f.50eee762.js",
+          "hash": "2e4c3ed4ad319da4",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/e273c56f.50eee762.js"
+        }
+      ]
+    },
+    "9647": {
+      "js": [
+        {
+          "file": "assets/js/5e95c892.27534424.js",
+          "hash": "6bec05385731123f",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/5e95c892.27534424.js"
+        }
+      ]
+    },
+    "9809": {
+      "js": [
+        {
+          "file": "assets/js/84214d27.d4798906.js",
+          "hash": "efc16542f41e8eb9",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/84214d27.d4798906.js"
+        }
+      ]
+    },
+    "9858": {
+      "js": [
+        {
+          "file": "assets/js/36994c47.7d7990f6.js",
+          "hash": "7ab3a874f98f74f1",
+          "publicPath": "/Hackathon-2025-Robotics-ai-Book1/ur/assets/js/36994c47.7d7990f6.js"
+        }
+      ]
+    }
+  }
+}

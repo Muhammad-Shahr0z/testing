@@ -1,0 +1,24 @@
+{
+  "id": "intro",
+  "title": "Introduction to Physical AI",
+  "description": "This chapter introduces the fundamental concepts of Physical AI, its importance, and its applications in the real world.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/Hackathon-2025-Robotics-ai-Book1/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Muhammad-Shahr0z/Hackathon-2025-Robotics-ai-Book1/tree/main/frontend/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "intro",
+    "title": "Introduction to Physical AI",
+    "slug": "/intro"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Basics of Humanoid Robotics",
+    "permalink": "/Hackathon-2025-Robotics-ai-Book1/docs/humanoid-robotics"
+  }
+}

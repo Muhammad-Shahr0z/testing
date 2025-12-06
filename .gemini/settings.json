@@ -1,0 +1,19 @@
+// ~/.gemini/settings.json
+{
+    "mcpServers": {
+        "github": {
+            "httpUrl": "https://api.githubcopilot.com/mcp/",
+            "headers": {
+                "Authorization": "Bearer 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"
+            }
+        },
+        "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"],
+      "env": {
+        "CONTEXT7_API_KEY": "e7e2ec01-c4ee-41ac-95f0-bafcd1ad07e9"
+      }
+    }
+    }
+      
+}

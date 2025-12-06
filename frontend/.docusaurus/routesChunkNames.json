@@ -1,0 +1,283 @@
+{
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog-995": {
+    "__comp": "a6aa9e1f",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "7661071f"
+      },
+      {
+        "content": "f4f34a3a"
+      },
+      {
+        "content": "8717b14a"
+      },
+      {
+        "content": "925b3f96"
+      }
+    ],
+    "__props": "52c817ab"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog/archive-d90": {
+    "__comp": "9e4087bc",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "__props": "93bbf83b"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog/authors-e8e": {
+    "__comp": "621db11d",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "__props": "bd5b5261"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog/authors/all-sebastien-lorber-articles-b40": {
+    "__comp": "33fc5bb8",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "items": [
+      {
+        "content": "7661071f"
+      },
+      {
+        "content": "f4f34a3a"
+      },
+      {
+        "content": "925b3f96"
+      }
+    ],
+    "sidebar": "814f3328",
+    "__props": "9f4233a2"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog/authors/yangshun-b31": {
+    "__comp": "33fc5bb8",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "items": [
+      {
+        "content": "7661071f"
+      },
+      {
+        "content": "8717b14a"
+      },
+      {
+        "content": "925b3f96"
+      }
+    ],
+    "sidebar": "814f3328",
+    "__props": "84214d27"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog/first-blog-post-1cf": {
+    "__comp": "ccc49370",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "content": "e273c56f"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog/long-blog-post-655": {
+    "__comp": "ccc49370",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "content": "73664a40"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog/mdx-blog-post-d1a": {
+    "__comp": "ccc49370",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "content": "59362658"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog/tags-88e": {
+    "__comp": "01a85c17",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "__props": "14f2bbf5"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog/tags/docusaurus-4b2": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "7661071f"
+      },
+      {
+        "content": "f4f34a3a"
+      },
+      {
+        "content": "8717b14a"
+      },
+      {
+        "content": "925b3f96"
+      }
+    ],
+    "__props": "6d69c366"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog/tags/facebook-b9b": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "7661071f"
+      }
+    ],
+    "__props": "46b0cc21"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog/tags/hello-8b9": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "7661071f"
+      },
+      {
+        "content": "8717b14a"
+      }
+    ],
+    "__props": "c769729b"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog/tags/hola-699": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "925b3f96"
+      }
+    ],
+    "__props": "f4062ceb"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/blog/welcome-8dd": {
+    "__comp": "ccc49370",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "content": "d9f32620"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/markdown-page-986": {
+    "__comp": "1f391b9e",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "content": "393be207"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/search-c59": {
+    "__comp": "1a4e3797",
+    "__context": {
+      "plugin": "c141421f"
+    }
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs-9a4": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "aba21aa0"
+    }
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs-d96": {
+    "__comp": "a7bd4aaa",
+    "__props": "517ca13f"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs-21c": {
+    "__comp": "a94703ab"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs/category/tutorial---basics-f4c": {
+    "__comp": "14eb3368",
+    "__props": "fe488eba"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs/category/tutorial---extras-c9f": {
+    "__comp": "14eb3368",
+    "__props": "36abeaea"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs/humanoid-robotics-0e8": {
+    "__comp": "17896441",
+    "content": "4bffc7b0"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs/intro-1db": {
+    "__comp": "17896441",
+    "content": "9e1a014e"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs/tutorial-basics/congratulations-749": {
+    "__comp": "17896441",
+    "content": "822bd8ab"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs/tutorial-basics/create-a-blog-post-4f2": {
+    "__comp": "17896441",
+    "content": "533a09ca"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs/tutorial-basics/create-a-document-d7e": {
+    "__comp": "17896441",
+    "content": "1e4232ab"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs/tutorial-basics/create-a-page-7c6": {
+    "__comp": "17896441",
+    "content": "5c868d36"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs/tutorial-basics/deploy-your-site-48e": {
+    "__comp": "17896441",
+    "content": "f55d3e7a"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs/tutorial-basics/markdown-features-c28": {
+    "__comp": "17896441",
+    "content": "18c41134"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs/tutorial-extras/manage-docs-versions-af9": {
+    "__comp": "17896441",
+    "content": "dff1c289"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/docs/tutorial-extras/translate-your-site-73d": {
+    "__comp": "17896441",
+    "content": "e44a2883"
+  },
+  "/Hackathon-2025-Robotics-ai-Book1/ur/-aa4": {
+    "__comp": "1df93b7f",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "config": "5e9f5e1a"
+  }
+}

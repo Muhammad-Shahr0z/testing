@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunktemp_docusaurus_app=globalThis.webpackChunktemp_docusaurus_app||[]).push([[1903],{1912:o=>{o.exports=JSON.parse('{"blogBasePath":"/Hackathon-2025-Robotics-ai-Book1/ur/blog","blogTitle":"Blog","authorsListPath":"/Hackathon-2025-Robotics-ai-Book1/ur/blog/authors"}')}}]);
